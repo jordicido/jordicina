@@ -248,7 +248,14 @@ nav:
                   - 6. Metodologies àgils: daw-ed/up2/06-metodologies-agils.md
                   - Activitat 2. Del codi a l’execució: daw-ed/up2/activitats/activitat-1-codi-execucio.md
                   - Activitat 3. Gestionem un projecte amb Scrum, Kanban i Trello: daw-ed/up2/activitats/activitat-2-de-la-idea-al-lliurament/informe.md
-              - UP3. Optimització i qualitat del codi: daw-ed/up3-optimitzacio.md
+              - UP3. Optimització i qualitat del codi:
+                  - Presentació: daw-ed/up3-optimitzacio.md
+                  - 1. Qualitat interna, llegibilitat i complexitat: daw-ed/up3/01-qualitat-interna.md
+                  - 2. Formatació, inspeccions i analitzadors: daw-ed/up3/02-formatacio-inspeccions-analitzadors.md
+                  - 3. Duplicació, funcions massa grans i noms poc clars: daw-ed/up3/03-duplicacio-funcions-noms.md
+                  - 4. Refactorització segura i revisió del diff: daw-ed/up3/04-refactoritzacio-segura-diff.md
+                  - 5. Mesura abans/després i documentació: daw-ed/up3/05-mesura-documentacio.md
+                  - 6. Lliurament de l’informe i defensa de les decisions: daw-ed/up3/06-lliurament-defensa.md
               - UP4. Proves i verificació:
                   - Presentació: daw-ed/up4-proves.md
                   - 1. Fonaments i tipus de proves: daw-ed/up4/01-fonaments-proves.md

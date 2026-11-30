@@ -28,16 +28,18 @@ En aquesta unitat aprendrem a millorar codi existent amb les ferramentes de l’
 
 ## Resultat d’aprenentatge relacionat
 
-**RA4.** Optimitzar codi emprant les eines disponibles a l’entorn de desenvolupament.
+**RA4.** Optimitzar codi emprant les ferramentes disponibles a l’entorn de desenvolupament.
 
 ## Itinerari
 
-1. Qualitat interna, llegibilitat i complexitat.
-2. Formatació, inspeccions i analitzadors.
-3. Duplicació, funcions massa grans i noms poc clars.
-4. Refactorització segura i revisió del diff.
-5. Mesura abans/després i documentació.
-6. Lliurament de l’informe i defensa de les decisions.
+1. [Qualitat interna, llegibilitat i complexitat](up3/01-qualitat-interna.md).
+2. [Formatació, inspeccions i analitzadors](up3/02-formatacio-inspeccions-analitzadors.md).
+3. [Duplicació, funcions massa grans i noms poc clars](up3/03-duplicacio-funcions-noms.md).
+4. [Refactorització segura i revisió del diff](up3/04-refactoritzacio-segura-diff.md).
+5. [Mesura abans/després i documentació](up3/05-mesura-documentacio.md).
+6. [Lliurament de l’informe i defensa de les decisions](up3/06-lliurament-defensa.md).
+
+> **Planificació de la teoria:** l’itinerari està dimensionat per a 15 sessions d’una hora. La duració de referència publicada continua sent de 16 hores i no es modifica en aquesta intervenció.
 
 ## Evidències
 
@@ -47,6 +49,6 @@ En aquesta unitat aprendrem a millorar codi existent amb les ferramentes de l’
 | Refactorització amb proves i diff | RA4 |
 | Comparativa abans/després | RA4 |
 
-El detall dels criteris i el format de lliurament s’indicaran en la pràctica corresponent.
+Els sis blocs de teoria desenvolupen els criteris del RA4 i preparen el producte final publicat: un informe de qualitat, refactorització i justificació de millores.
 
 [Tornar a l’inici d’Entorns de desenvolupament](index.md) · [Consultar l’avaluació](avaluacio.md)
