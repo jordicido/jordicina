@@ -29,7 +29,7 @@ El mòdul s’organitza en sis unitats de programació. Les activitats del centr
 | --- | --- | ---: | --- |
 | UP1 | Entorns integrats de desenvolupament · RA2 | 10 h | 1r trimestre |
 | UP2 | Elements i eines del desenvolupament · RA1 | 11 h | 1r trimestre |
-| UP3 | Optimització i qualitat del codi · RA4 | 16 h | 2n trimestre |
+| UP3 | Control de versions, documentació i qualitat del codi · RA4 | 15 h de teoria | 2n trimestre |
 | UP4 | Proves i verificació · RA3 | 13 h | 2n trimestre |
 | UP5 | Diagrames de classes · RA5 | 11 h | 3r trimestre |
 | UP6 | Diagrames de comportament · RA6 | 11 h | 3r trimestre |

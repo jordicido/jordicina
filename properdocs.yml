@@ -248,14 +248,17 @@ nav:
                   - 6. Metodologies àgils: daw-ed/up2/06-metodologies-agils.md
                   - Activitat 2. Del codi a l’execució: daw-ed/up2/activitats/activitat-1-codi-execucio.md
                   - Activitat 3. Gestionem un projecte amb Scrum, Kanban i Trello: daw-ed/up2/activitats/activitat-2-de-la-idea-al-lliurament/informe.md
-              - UP3. Optimització i qualitat del codi:
+              - UP3. Control de versions, documentació i qualitat del codi:
                   - Presentació: daw-ed/up3-optimitzacio.md
-                  - 1. Qualitat interna, llegibilitat i complexitat: daw-ed/up3/01-qualitat-interna.md
-                  - 2. Formatació, inspeccions i analitzadors: daw-ed/up3/02-formatacio-inspeccions-analitzadors.md
-                  - 3. Duplicació, funcions massa grans i noms poc clars: daw-ed/up3/03-duplicacio-funcions-noms.md
-                  - 4. Refactorització segura i revisió del diff: daw-ed/up3/04-refactoritzacio-segura-diff.md
-                  - 5. Mesura abans/després i documentació: daw-ed/up3/05-mesura-documentacio.md
-                  - 6. Lliurament de l’informe i defensa de les decisions: daw-ed/up3/06-lliurament-defensa.md
+                  - 1. Introducció al control de versions i Git: daw-ed/up3/01-introduccio-control-versions.md
+                  - 2. Repositoris locals, commits i historial: daw-ed/up3/02-repositoris-locals-commits.md
+                  - 3. Branques, fusions i conflictes: daw-ed/up3/03-branques-fusions-conflictes.md
+                  - 4. Repositoris remots i GitHub: daw-ed/up3/04-repositoris-remots-github.md
+                  - 5. Desenvolupament col·laboratiu: daw-ed/up3/05-desenvolupament-collaboratiu.md
+                  - 6. Integració contínua amb GitHub Actions: daw-ed/up3/06-integracio-continua.md
+                  - 7. Documentació amb Markdown i Javadoc: daw-ed/up3/07-documentacio-markdown-javadoc.md
+                  - 8. Qualitat i anàlisi estàtica del codi: daw-ed/up3/08-qualitat-analisi-estatica.md
+                  - 9. Refactorització del codi i proves: daw-ed/up3/09-refactoritzacio-proves.md
               - UP4. Proves i verificació:
                   - Presentació: daw-ed/up4-proves.md
                   - 1. Fonaments i tipus de proves: daw-ed/up4/01-fonaments-proves.md
