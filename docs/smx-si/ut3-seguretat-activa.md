@@ -44,6 +44,12 @@ El cicle és una guia mental, no una recepta rígida. En un incident real algune
 | [5. Plans de contingència i resposta a incidents](ut3-seguretat-activa/05-plans-contingencia-incidents.md) | RA3.a | Registrar, contindre, escalar i verificar la recuperació. |
 | [6. Tècniques de recuperació de dades](ut3-seguretat-activa/06-recuperacio-dades.md) | RA3.f | Restaurar còpies i recuperar fitxers en suports virtuals de prova. |
 
+## Activitats
+
+| Activitat | Criteri | Modalitat |
+| --- | --- | --- |
+| [Activitat 2. Instal·lar o no instal·lar?](ut3-seguretat-activa/activitats/activitat-2-keepass.md) | RA3.d | Individual |
+
 ## Abans de practicar
 
 Tot el material és defensiu. No descarregues ni executes malware real, no desactives proteccions per a forçar una prova i no treballes amb dades personals. Les pràctiques de detecció es fan amb EICAR o fitxers de test; les de recuperació, amb discos virtuals secundaris o imatges preparades. Abans d’aïllar una màquina per a una descàrrega legítima, actualitza-la i prepara un snapshot; després, usa una xarxa de laboratori autoritzada.
