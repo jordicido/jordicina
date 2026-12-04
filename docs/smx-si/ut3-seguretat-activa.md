@@ -48,7 +48,7 @@ El cicle és una guia mental, no una recepta rígida. En un incident real algune
 
 | Activitat | Criteri | Modalitat |
 | --- | --- | --- |
-| [Activitat 2. Instal·lar o no instal·lar?](ut3-seguretat-activa/activitats/activitat-2-keepass.md) | RA3.d | Individual |
+| [Activitat 2. Instal·lar o no instal·lar?](ut3-seguretat-activa/activitats/activitat-2-veracrypt.md) | RA3.d | Individual |
 
 ## Abans de practicar
 
