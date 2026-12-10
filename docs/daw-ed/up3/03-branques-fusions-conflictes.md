@@ -161,4 +161,4 @@ Una branca és una línia de treball barata de crear; una fusió integra històr
 
 Per ampliar, consulta [git switch](https://git-scm.com/docs/git-switch), [git branch](https://git-scm.com/docs/git-branch), [git merge](https://git-scm.com/docs/git-merge) i la [resolució de conflictes en IntelliJ IDEA](https://www.jetbrains.com/help/idea/resolve-conflicts.html).
 
-[Apartat anterior: repositoris locals, commits i historial](02-repositoris-locals-commits.md) · [Apartat següent: repositoris remots i GitHub](04-repositoris-remots-github.md)
+[Activitat anterior: el meu primer manual de Git](activitats/activitat-manual-git.md) · [Apartat següent: repositoris remots i GitHub](04-repositoris-remots-github.md)

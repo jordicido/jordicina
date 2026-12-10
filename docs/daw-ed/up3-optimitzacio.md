@@ -42,6 +42,12 @@ En aquesta unitat aprendrem a treballar com ho fa un equip de desenvolupament: g
 8. [Qualitat i anàlisi estàtica del codi](up3/08-qualitat-analisi-estatica.md).
 9. [Refactorització del codi i proves](up3/09-refactoritzacio-proves.md).
 
+### Activitats
+
+| Activitat | Producte |
+| --- | --- |
+| [1. El meu primer manual de Git](up3/activitats/activitat-manual-git.md) | Repositori local amb quatre commits, manual de Git i document de validacions. |
+
 | Apartat | Hores | Sessions | CA principals |
 | --- | ---: | ---: | --- |
 | 3.1–3.3. Git local, commits, branques i conflictes | 5 | 1–5 | RA4.f |

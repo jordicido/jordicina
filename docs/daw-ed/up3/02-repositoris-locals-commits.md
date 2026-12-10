@@ -189,4 +189,4 @@ La staging area és una frontera conscient entre editar i registrar. Un bon flux
 
 Per ampliar, consulta [git add](https://git-scm.com/docs/git-add), [git commit](https://git-scm.com/docs/git-commit), [git diff](https://git-scm.com/docs/git-diff), [git restore](https://git-scm.com/docs/git-restore), [git revert](https://git-scm.com/docs/git-revert) i la [documentació de commits d’IntelliJ IDEA](https://www.jetbrains.com/help/idea/commit-and-push-changes.html).
 
-[Apartat anterior: introducció al control de versions](01-introduccio-control-versions.md) · [Apartat següent: branques, fusions i conflictes](03-branques-fusions-conflictes.md)
+[Apartat anterior: introducció al control de versions](01-introduccio-control-versions.md) · [Activitat 1: el meu primer manual de Git](activitats/activitat-manual-git.md)

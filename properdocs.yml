@@ -253,6 +253,7 @@ nav:
                   - Presentació: daw-ed/up3-optimitzacio.md
                   - 1. Introducció al control de versions i Git: daw-ed/up3/01-introduccio-control-versions.md
                   - 2. Repositoris locals, commits i historial: daw-ed/up3/02-repositoris-locals-commits.md
+                  - Activitat 1. El meu primer manual de Git: daw-ed/up3/activitats/activitat-manual-git.md
                   - 3. Branques, fusions i conflictes: daw-ed/up3/03-branques-fusions-conflictes.md
                   - 4. Repositoris remots i GitHub: daw-ed/up3/04-repositoris-remots-github.md
                   - 5. Desenvolupament col·laboratiu: daw-ed/up3/05-desenvolupament-collaboratiu.md
