@@ -212,7 +212,7 @@ nav:
                   - 7. Proves i rendiment: daw-daw/up3/07-pruebas-rendimiento.md
                   - 8. Administració i documentació: daw-daw/up3/08-administracion-documentacion.md
                   - 9. Virtualització, contenidors i núvol: daw-daw/up3/09-virtualizacion-contenedores-nube.md
-              - UP6. Documentació, control de versions i integració contínua:
+              - UP4. Documentació, control de versions i integració contínua:
                   - Índex i presentació: daw-daw/up6-documentacio-versions/index.md
                   - UP4.1. Ferramentes per a generar documentació: daw-daw/up6-documentacio-versions/01-ferramentes-documentacio.md
                   - UP4.2. Documentació dels components de programari en PHP: daw-daw/up6-documentacio-versions/02-documentacio-php.md
@@ -220,17 +220,17 @@ nav:
                   - UP4.4. Control de versions amb Git: daw-daw/up6-documentacio-versions/04-control-versions-git.md
                   - UP4.5. Accessibilitat i seguretat del control de versions: daw-daw/up6-documentacio-versions/05-accessibilitat-seguretat.md
                   - UP4.6. Repositoris remots amb GitHub i ampliació de CI: daw-daw/up6-documentacio-versions/06-github-actions-ci.md
-              - UP4. Administració de servidors de transferència d'arxius:
+              - UP5. Administració de servidors de transferència d'arxius:
                   - Índex i presentació: daw-daw/up4-transferencia-arxius/index.md
-                  - UP4.1. Instal·lació i configuració del servidor de transferència: daw-daw/up4-transferencia-arxius/01-servidors-ftp.md
-                  - UP4.2. Usuaris, grups, permisos i aïllament: daw-daw/up4-transferencia-arxius/02-usuaris-grups.md
-                  - UP4.3. Accés en mode actiu i passiu: daw-daw/up4-transferencia-arxius/03-mode-actiu-passiu.md
-                  - UP4.4. Clients FTP i proves de funcionament: daw-daw/up4-transferencia-arxius/04-clients-ftp.md
-                  - UP4.5. Instal·lació, configuració i connexió de SFTP: daw-daw/up4-transferencia-arxius/05-sftp.md
-                  - UP4.6. Transferència integrada en servidors web: daw-daw/up4-transferencia-arxius/06-webdav.md
-                  - UP4.7. Documentació i administració del servei: daw-daw/up4-transferencia-arxius/07-documentacio-administracio.md
-                  - UP4.8. Virtualització, núvol i contenidors: daw-daw/up4-transferencia-arxius/08-virtualitzacio.md
-              - UP5. Serveis de xarxa implicats en el desplegament: daw-daw/up5-serveis-xarxa.md
+                  - UP5.1. Instal·lació i configuració del servidor de transferència: daw-daw/up4-transferencia-arxius/01-servidors-ftp.md
+                  - UP5.2. Usuaris, grups, permisos i aïllament: daw-daw/up4-transferencia-arxius/02-usuaris-grups.md
+                  - UP5.3. Accés en mode actiu i passiu: daw-daw/up4-transferencia-arxius/03-mode-actiu-passiu.md
+                  - UP5.4. Clients FTP i proves de funcionament: daw-daw/up4-transferencia-arxius/04-clients-ftp.md
+                  - UP5.5. Instal·lació, configuració i connexió de SFTP: daw-daw/up4-transferencia-arxius/05-sftp.md
+                  - UP5.6. Transferència integrada en servidors web: daw-daw/up4-transferencia-arxius/06-webdav.md
+                  - UP5.7. Documentació i administració del servei: daw-daw/up4-transferencia-arxius/07-documentacio-administracio.md
+                  - UP5.8. Virtualització, núvol i contenidors: daw-daw/up4-transferencia-arxius/08-virtualitzacio.md
+              - UP6. Serveis de xarxa implicats en el desplegament: daw-daw/up5-serveis-xarxa.md
           - Programació didàctica: daw-daw/programacio-didactica.md
           - Materials: daw-daw/materials.md
           - Recursos: daw-daw/recursos.md

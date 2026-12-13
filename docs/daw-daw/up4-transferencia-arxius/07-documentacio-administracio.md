@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.7. Documentació de la configuració i administració del servei
+# UP5.7. Documentació de la configuració i administració del servei
 
 **Criteri RA4.g — ampliació didàctica (sense PDF específic).**
 
@@ -11,7 +11,7 @@ hide:
 
 Un servei no està completament desplegat fins que una altra persona autoritzada és capaç d'entendre'l, verificar-ne el funcionament, administrar-lo i recuperar-lo davant d'una incidència. La documentació no ha de ser únicament una col·lecció de captures: ha d'explicar les decisions, els procediments i els resultats.
 
-La documentació tècnica facilita la incorporació de nous administradors, la resolució d'incidències, les actualitzacions, les auditories i la recuperació davant de pèrdues de dades. Igual que en la UP4, es pot versionar amb Git, sempre que no continga secrets.
+La documentació tècnica facilita la incorporació de nous administradors, la resolució d'incidències, les actualitzacions, les auditories i la recuperació davant de pèrdues de dades. Igual que en la UP5, es pot versionar amb Git, sempre que no continga secrets.
 
 ### 2. Tipus de documentació
 
@@ -182,10 +182,10 @@ Per a vsftpd, on no disposem del mateix mecanisme general de comprovació de sin
 
 ### 8. Activitat (RA4.g)
 
-Elabora el manual tècnic de les pràctiques UP4.1–UP4.6. Inclou l'arquitectura, els comandaments, els fitxers de configuració comentats, el procediment de gestió d'usuaris, la matriu de proves amb resultats reals, les incidències i una prova de recuperació en un directori separat. Entrega la documentació en Markdown, amb captures contextualitzades i sense secrets. Una altra persona ha de poder reproduir la configuració a partir del manual.
+Elabora el manual tècnic de les pràctiques UP5.1–UP5.6. Inclou l'arquitectura, els comandaments, els fitxers de configuració comentats, el procediment de gestió d'usuaris, la matriu de proves amb resultats reals, les incidències i una prova de recuperació en un directori separat. Entrega la documentació en Markdown, amb captures contextualitzades i sense secrets. Una altra persona ha de poder reproduir la configuració a partir del manual.
 
 ---
 
 ---
 
-[Anterior: UP4.6](06-webdav.md) · [Següent: UP4.8](08-virtualitzacio.md)
+[Anterior: UP5.6](06-webdav.md) · [Següent: UP5.8](08-virtualitzacio.md)

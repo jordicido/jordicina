@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.1. Instal·lació i configuració del servidor de transferència d'arxius
+# UP5.1. Instal·lació i configuració del servidor de transferència d'arxius
 
 **Criteri RA4.a**
 
@@ -55,7 +55,7 @@ Utilitzarem vsftpd per la seua estabilitat, rendiment, escalabilitat, facilitat 
 
 ### 5. Instal·lació de vsftpd en Ubuntu Server
 
-*Ampliació pràctica del material UP4.1.*
+*Ampliació pràctica del material UP5.1.*
 
 Primer identifiquem la xarxa i actualitzem l'índex de paquets:
 
@@ -164,4 +164,4 @@ Instal·la vsftpd, configura el servei segons l'entorn i documenta la IP, la ver
 
 ---
 
-[Índex de la UP4](index.md) · [Següent: UP4.2](02-usuaris-grups.md)
+[Índex de la UP5](index.md) · [Següent: UP5.2](02-usuaris-grups.md)

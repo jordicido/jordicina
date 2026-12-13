@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.8. Virtualització i desplegament en el núvol i en contenidors
+# UP5.8. Virtualització i desplegament en el núvol i en contenidors
 
 **Criteri RA4.h — ampliació didàctica (sense PDF específic).**
 
@@ -49,7 +49,7 @@ Procediment:
 
 1. Crear la VM, instal·lar Ubuntu Server i configurar la xarxa.
 2. Verificar les adreces amb `ip -br address` i la ruta amb `ip route`.
-3. Instal·lar i configurar OpenSSH/SFTP seguint UP4.5 (i vsftpd si és necessari per a les proves FTP aïllades).
+3. Instal·lar i configurar OpenSSH/SFTP seguint UP5.5 (i vsftpd si és necessari per a les proves FTP aïllades).
 4. Comprovar la connexió des de l'amfitrió.
 5. Reiniciar la VM i verificar que el servei torna a estar disponible i que els arxius persistixen.
 6. Documentar la topologia i una incidència de configuració, si n'hi ha.
@@ -75,7 +75,7 @@ Des del client, substituïm `IP_SERVIDOR_NUVOL` i `ADMIN` pels valors reals que 
 ssh -i ~/.ssh/clau-admin ADMIN@IP_SERVIDOR_NUVOL
 ```
 
-Verifiquem la clau de servidor a través d'un canal fiable (consola del proveïdor o registre d'aprovisionament). Instal·lem OpenSSH si cal i apliquem el model d'usuaris confinats de UP4.5. Per a un servidor exposat a Internet, configurem des del principi l'autenticació del compte de transferència amb clau pública, i no amb contrasenya. No reutilitzem la clau administrativa com a clau del compte SFTP.
+Verifiquem la clau de servidor a través d'un canal fiable (consola del proveïdor o registre d'aprovisionament). Instal·lem OpenSSH si cal i apliquem el model d'usuaris confinats de UP5.5. Per a un servidor exposat a Internet, configurem des del principi l'autenticació del compte de transferència amb clau pública, i no amb contrasenya. No reutilitzem la clau administrativa com a clau del compte SFTP.
 
 El tallafoc de la màquina virtual i el del proveïdor són controls independents. Una regla correcta en un no compensa una regla incorrecta en l'altre. Manteniu un accés d'administració de recuperació.
 
@@ -276,7 +276,7 @@ docker compose exec sftp ssh-keygen -lf /var/lib/ssh-hostkeys/ssh_host_ed25519_k
 Des de l'amfitrió Docker connectem amb el port publicat:
 
 ```bash
-printf '%s\n' 'Dades persistents de la UP4' > persistent.txt
+printf '%s\n' 'Dades persistents de la UP5' > persistent.txt
 sftp -P 2222 -i ~/.ssh/up5_container -o IdentitiesOnly=yes alumne@127.0.0.1
 ```
 
@@ -347,4 +347,4 @@ En cada entorn, aporta proves de connexió, transferència, permisos, identitat 
 
 ---
 
-[Anterior: UP4.7](07-documentacio-administracio.md) · [Índex de la UP4](index.md)
+[Anterior: UP5.7](07-documentacio-administracio.md) · [Índex de la UP5](index.md)

@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.3. Accés al servidor en mode actiu i passiu
+# UP5.3. Accés al servidor en mode actiu i passiu
 
 **Criteri RA4.c**
 
@@ -128,4 +128,4 @@ Realitza una transferència en cada mode, aporta els missatges del client que id
 
 ---
 
-[Anterior: UP4.2](02-usuaris-grups.md) · [Següent: UP4.4](04-clients-ftp.md)
+[Anterior: UP5.2](02-usuaris-grups.md) · [Següent: UP5.4](04-clients-ftp.md)

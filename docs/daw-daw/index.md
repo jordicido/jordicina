@@ -33,10 +33,21 @@ hide:
   <a class="module-card" href="up1-implantacio-arquitectures/"><strong>UP1 · Implantació d'arquitectures web</strong><span>Models, protocols, servidors, virtualització, contenidors i requisits.</span></a>
   <a class="module-card" href="up2/"><strong>UP2 · Servidors web</strong><span>Mòduls, hosts virtuals, autenticació, HTTPS, certificats, logs, Docker i AWS.</span></a>
   <a class="module-card" href="up3/"><strong>UP3 · Servidors d'aplicacions</strong><span>Configuració, seguretat, cooperació amb el servidor web i rendiment.</span></a>
-  <a class="module-card" href="up6-documentacio-versions/"><strong>UP6 · Documentació i versions</strong><span>Documentació, Git, GitHub i integració contínua.</span></a>
-  <a class="module-card" href="up4-transferencia-arxius/"><strong>UP4 · Administració de servidors de transferència</strong><span>FTP, SFTP, WebDAV, usuaris, proves i desplegament virtualitzat.</span></a>
-  <a class="module-card" href="up5-serveis-xarxa/"><strong>UP5 · Serveis de xarxa</strong><span>DNS, directoris, OpenLDAP i autenticació centralitzada.</span></a>
+  <a class="module-card" href="up6-documentacio-versions/"><strong>UP4 · Documentació i versions</strong><span>Documentació, Git, GitHub i integració contínua.</span></a>
+  <a class="module-card" href="up4-transferencia-arxius/"><strong>UP5 · Administració de servidors de transferència</strong><span>FTP, SFTP, WebDAV, usuaris, proves i desplegament virtualitzat.</span></a>
+  <a class="module-card" href="up5-serveis-xarxa/"><strong>UP6 · Serveis de xarxa</strong><span>DNS, directoris, OpenLDAP i autenticació centralitzada.</span></a>
 </div>
+
+<h2>Resultats d'aprenentatge i unitats</h2>
+
+| Mòdul | RA | Resultat d'aprenentatge | Pes | Sessions | UP |
+| --- | --- | --- | ---: | ---: | --- |
+| DAW | RA1 | Implanta arquitectures web analitzant i aplicant criteris de funcionalitat. | 10 % | 2 | UP1 |
+| DAW | RA2 | Implanta aplicacions web en servidors web, avaluant i aplicant criteris de configuració per al seu funcionament segur. | 20 % | 4 | UP2 |
+| DAW | RA3 | Implanta aplicacions web en servidors d'aplicacions, avaluant i aplicant criteris de configuració per al seu funcionament segur. | 20 % | 4 | UP3 |
+| DAW | RA4 | Administra servidors de transferència d'arxius, avaluant i aplicant criteris de configuració que garantisquen la disponibilitat del servei. | 15 % | 3 | UP5 |
+| DAW | RA5 | Verifica l'execució d'aplicacions web comprovant els paràmetres de configuració de serveis de xarxa. | 20 % | 4 | UP6 |
+| DAW | RA6 | Elabora la documentació de l'aplicació web avaluant i seleccionant ferramentes de generació de documentació, control de versions i integració contínua. | 15 % | 3 | UP4 |
 
 <section class="module-highlight">
   <h2>Accessos ràpids</h2>

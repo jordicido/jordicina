@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.5. Instal·lació, configuració i connexió de SFTP
+# UP5.5. Instal·lació, configuració i connexió de SFTP
 
 **Criteri RA4.e**
 
@@ -259,4 +259,4 @@ Instal·la SFTP, crea un compte confinat, comprova que no té shell i transferei
 
 ---
 
-[Anterior: UP4.4](04-clients-ftp.md) · [Següent: UP4.6](06-webdav.md)
+[Anterior: UP5.4](04-clients-ftp.md) · [Següent: UP5.6](06-webdav.md)

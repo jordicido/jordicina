@@ -5,7 +5,7 @@ hide:
 
 -->
 
-# UP4. Administració de servidors de transferència d'arxius
+# UP5. Administració de servidors de transferència d'arxius
 
 **Mòdul:** Desplegament d'Aplicacions Web · **Curs:** 2n DAW · **Resultat d'aprenentatge:** RA4
 
@@ -15,7 +15,7 @@ Quan desenvolupem una aplicació web, el codi i els recursos es troben inicialme
 
 En esta unitat aprendrem a instal·lar i administrar serveis de transferència d'arxius, controlar l'accés dels usuaris, comprovar les connexions, protegir les comunicacions i integrar estos serveis amb servidors web. Finalment, estudiarem com documentar i reproduir un desplegament en màquines virtuals, en el núvol i en contenidors.
 
-Un servei de transferència no és, per si mateix, un sistema de desplegament automatitzat. Podem utilitzar-lo per publicar arxius, però en producció també cal controlar les versions, les proves, la configuració, les dependències i la recuperació davant d'errors. Esta unitat es relaciona, per tant, amb la UP4 de documentació, control de versions i integració contínua.
+Un servei de transferència no és, per si mateix, un sistema de desplegament automatitzat. Podem utilitzar-lo per publicar arxius, però en producció també cal controlar les versions, les proves, la configuració, les dependències i la recuperació davant d'errors. Esta unitat es relaciona, per tant, amb la UP5 de documentació, control de versions i integració contínua.
 
 ### Resultat d'aprenentatge
 
@@ -38,14 +38,14 @@ Un servei de transferència no és, per si mateix, un sistema de desplegament au
 
 | Apartat | Continguts | CE |
 | --- | --- | --- |
-| [UP4.1](01-servidors-ftp.md) | Instal·lació i configuració del servidor FTP | a |
-| [UP4.2](02-usuaris-grups.md) | Usuaris, grups, permisos i aïllament | b |
-| [UP4.3](03-mode-actiu-passiu.md) | FTP en mode actiu i passiu | c |
-| [UP4.4](04-clients-ftp.md) | Clients FTP i proves de funcionament | d |
-| [UP4.5](05-sftp.md) | Instal·lació, configuració i connexió SFTP | e |
-| [UP4.6](06-webdav.md) | Integració de serveis de transferència amb servidors web | f |
-| [UP4.7](07-documentacio-administracio.md) | Documentació i administració del servei | g |
-| [UP4.8](08-virtualitzacio.md) | Virtualització, núvol i contenidors | h |
+| [UP5.1](01-servidors-ftp.md) | Instal·lació i configuració del servidor FTP | a |
+| [UP5.2](02-usuaris-grups.md) | Usuaris, grups, permisos i aïllament | b |
+| [UP5.3](03-mode-actiu-passiu.md) | FTP en mode actiu i passiu | c |
+| [UP5.4](04-clients-ftp.md) | Clients FTP i proves de funcionament | d |
+| [UP5.5](05-sftp.md) | Instal·lació, configuració i connexió SFTP | e |
+| [UP5.6](06-webdav.md) | Integració de serveis de transferència amb servidors web | f |
+| [UP5.7](07-documentacio-administracio.md) | Documentació i administració del servei | g |
+| [UP5.8](08-virtualitzacio.md) | Virtualització, núvol i contenidors | h |
 
 Els apartats 1–6 adapten els materials originals. Els procediments addicionals, les comprovacions i les activitats són ampliacions didàctiques; els apartats 7 i 8 són nous, perquè no hi ha PDF específics per als criteris g) i h). No s'estableixen ponderacions noves dels criteris.
 
@@ -152,4 +152,4 @@ S'han adaptat els esquemes i captures a explicacions, taules i diagrames textual
 
 ---
 
-[Començar UP4.1](01-servidors-ftp.md) · [Guia de l'assignatura](../guia-assignatura.md)
+[Començar UP5.1](01-servidors-ftp.md) · [Guia de l'assignatura](../guia-assignatura.md)

@@ -2,7 +2,7 @@
 hide:
   - navigation
 ---
-# UP5. Serveis de xarxa implicats en el desplegament
+# UP6. Serveis de xarxa implicats en el desplegament
 
 ## Presentació
 
@@ -86,6 +86,6 @@ Dibuixa el flux DNS–servidor web–aplicació–directori, prepara una taula d
 !!! warning "Entorns autoritzats"
     No canvies DNS d'un domini real ni proves autenticació contra directoris que no siguen teus. Utilitza zones i comptes de laboratori.
 
-### Resum de la UP5
+### Resum de la UP6
 
 DNS localitza serveis; el directori organitza identitats; l'aplicació transforma identitats en permisos. El desplegament és fiable quan noms, adreces, ports, certificats, filtres i proves apunten al mateix entorn i estan documentats.

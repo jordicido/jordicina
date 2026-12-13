@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.2. Creació d'usuaris i grups per a l'accés remot al servidor FTP
+# UP5.2. Creació d'usuaris i grups per a l'accés remot al servidor FTP
 
 **Criteri RA4.b**
 
@@ -132,4 +132,4 @@ Crea dos usuaris i un grup, assigna els permisos, configura el chroot i valida q
 
 ---
 
-[Anterior: UP4.1](01-servidors-ftp.md) · [Següent: UP4.3](03-mode-actiu-passiu.md)
+[Anterior: UP5.1](01-servidors-ftp.md) · [Següent: UP5.3](03-mode-actiu-passiu.md)

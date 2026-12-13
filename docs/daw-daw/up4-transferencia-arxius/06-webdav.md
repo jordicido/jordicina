@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.6. Serveis de transferència d'arxius integrats en servidors web
+# UP5.6. Serveis de transferència d'arxius integrats en servidors web
 
 **Criteri RA4.f**
 
@@ -217,4 +217,4 @@ Habilita WebDAV en Apache, configura l'autenticació, comprova que un usuari no 
 
 ---
 
-[Anterior: UP4.5](05-sftp.md) · [Següent: UP4.7](07-documentacio-administracio.md)
+[Anterior: UP5.5](05-sftp.md) · [Següent: UP5.7](07-documentacio-administracio.md)

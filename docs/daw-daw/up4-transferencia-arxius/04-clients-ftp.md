@@ -3,7 +3,7 @@ hide:
   - navigation
 ---
 
-# UP4.4. Proves amb clients FTP
+# UP5.4. Proves amb clients FTP
 
 **Criteri RA4.d**
 
@@ -153,7 +153,7 @@ Transferim `prova.txt` a `upload`, el descarreguem a un directori local diferent
 
 ### 7. Automatització i gestió d'errors
 
-Un client de terminal es pot utilitzar en scripts per a transferències repetitives. En producció és preferible fer-ho mitjançant SFTP amb claus SSH, sense incrustar contrasenyes en els scripts, arguments de línia d'ordres o repositoris Git. En la secció UP4.5 es mostra un exemple de transferència no interactiva.
+Un client de terminal es pot utilitzar en scripts per a transferències repetitives. En producció és preferible fer-ho mitjançant SFTP amb claus SSH, sense incrustar contrasenyes en els scripts, arguments de línia d'ordres o repositoris Git. En la secció UP5.5 es mostra un exemple de transferència no interactiva.
 
 Un procés automatitzat ha de comprovar el codi d'eixida, registrar els errors sense dades sensibles i evitar donar per completada una operació que ha fallat. Si es reintenta una transferència, cal considerar si sobreescriu un arxiu vàlid o deixa un arxiu incomplet.
 
@@ -177,4 +177,4 @@ Anota el resultat real i l'evidència de cada prova. Si hi ha una discrepància 
 
 ---
 
-[Anterior: UP4.3](03-mode-actiu-passiu.md) · [Següent: UP4.5](05-sftp.md)
+[Anterior: UP5.3](03-mode-actiu-passiu.md) · [Següent: UP5.5](05-sftp.md)

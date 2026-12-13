@@ -2,7 +2,7 @@
 hide:
   - navigation
 ---
-# UP6. Documentació, control de versions i integració contínua
+# UP4. Documentació, control de versions i integració contínua
 **Mòdul:** Desplegament d'Aplicacions Web · **Curs:** 2n DAW
 
 ## Presentació de la unitat
