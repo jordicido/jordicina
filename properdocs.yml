@@ -212,7 +212,14 @@ nav:
                   - 7. Proves i rendiment: daw-daw/up3/07-pruebas-rendimiento.md
                   - 8. Administració i documentació: daw-daw/up3/08-administracion-documentacion.md
                   - 9. Virtualització, contenidors i núvol: daw-daw/up3/09-virtualizacion-contenedores-nube.md
-              - UP6. Documentació, control de versions i integració contínua: daw-daw/up6-documentacio-versions.md
+              - UP6. Documentació, control de versions i integració contínua:
+                  - Índex i presentació: daw-daw/up6-documentacio-versions/index.md
+                  - UP4.1. Ferramentes per a generar documentació: daw-daw/up6-documentacio-versions/01-ferramentes-documentacio.md
+                  - UP4.2. Documentació dels components de programari en PHP: daw-daw/up6-documentacio-versions/02-documentacio-php.md
+                  - UP4.3. Documentació del projecte: daw-daw/up6-documentacio-versions/03-documentacio-projecte.md
+                  - UP4.4. Control de versions amb Git: daw-daw/up6-documentacio-versions/04-control-versions-git.md
+                  - UP4.5. Accessibilitat i seguretat del control de versions: daw-daw/up6-documentacio-versions/05-accessibilitat-seguretat.md
+                  - UP4.6. Repositoris remots amb GitHub i ampliació de CI: daw-daw/up6-documentacio-versions/06-github-actions-ci.md
               - UP4. Servidors de transferència d'arxius: daw-daw/up4-transferencia-arxius.md
               - UP5. Serveis de xarxa implicats en el desplegament: daw-daw/up5-serveis-xarxa.md
           - Programació didàctica: daw-daw/programacio-didactica.md
