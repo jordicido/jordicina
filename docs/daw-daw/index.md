@@ -33,9 +33,9 @@ hide:
   <a class="module-card" href="up1-implantacio-arquitectures/"><strong>UP1 · Implantació d'arquitectures web</strong><span>Models, protocols, servidors, virtualització, contenidors i requisits.</span></a>
   <a class="module-card" href="up2/"><strong>UP2 · Servidors web</strong><span>Mòduls, hosts virtuals, autenticació, HTTPS, certificats, logs, Docker i AWS.</span></a>
   <a class="module-card" href="up3/"><strong>UP3 · Servidors d'aplicacions</strong><span>Configuració, seguretat, cooperació amb el servidor web i rendiment.</span></a>
-  <a class="module-card" href="up6-documentacio-versions/"><strong>UP4 · Documentació i versions</strong><span>Documentació, Git, GitHub i integració contínua.</span></a>
-  <a class="module-card" href="up4-transferencia-arxius/"><strong>UP5 · Administració de servidors de transferència</strong><span>FTP, SFTP, WebDAV, usuaris, proves i desplegament virtualitzat.</span></a>
-  <a class="module-card" href="up5-serveis-xarxa/"><strong>UP6 · Serveis de xarxa</strong><span>DNS, directoris, OpenLDAP i autenticació centralitzada.</span></a>
+  <a class="module-card" href="up4-documentacio-versions/"><strong>UP4 · Documentació i versions</strong><span>Documentació, Git, GitHub i integració contínua.</span></a>
+  <a class="module-card" href="up5-transferencia-arxius/"><strong>UP5 · Administració de servidors de transferència</strong><span>FTP, SFTP, WebDAV, usuaris, proves i desplegament virtualitzat.</span></a>
+  <a class="module-card" href="up6-serveis-xarxa/"><strong>UP6 · Serveis de xarxa</strong><span>DNS, directoris, OpenLDAP i autenticació centralitzada.</span></a>
 </div>
 
 <h2>Resultats d'aprenentatge i unitats</h2>

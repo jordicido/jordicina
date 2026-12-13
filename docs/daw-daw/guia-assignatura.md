@@ -29,13 +29,13 @@ El mòdul s'organitza en sis unitats de programació. La **UP1** és la porta d'
 | [UP1](up1-implantacio-arquitectures.md) | Implantació d'arquitectures web | 7 | 2 | 1r trimestre |
 | [UP2](up2/index.md) | Configuració i seguretat del servidor web | 15 | 4 | 1r trimestre |
 | [UP3](up3-servidors-aplicacions.md) | Administració de servidors d'aplicacions | 15 | 4 | 1r trimestre |
-| [UP6](up6-documentacio-versions/index.md) | Documentació, control de versions i integració contínua | 11 | 3 | 2n trimestre |
-| [UP4](up4-transferencia-arxius/index.md) | Servidors de transferència d'arxius | 14 | 3 | 2n trimestre |
-| [UP5](up5-serveis-xarxa.md) | Serveis de xarxa implicats en el desplegament | 11 | 2 | 2n trimestre |
+| [UP4](up4-documentacio-versions/index.md) | Documentació, control de versions i integració contínua | 11 | 3 | 2n trimestre |
+| [UP5](up5-transferencia-arxius/index.md) | Servidors de transferència d'arxius | 14 | 3 | 2n trimestre |
+| [UP6](up6-serveis-xarxa.md) | Serveis de xarxa implicats en el desplegament | 11 | 2 | 2n trimestre |
 
 El calendari detallat de les [18 sessions](calendaritzacio.md) assumeix dues hores per sessió i distribueix el treball de cada UP.
 
-Les 73 hores del centre es complementen amb 27 hores de formació en empresa. L'ordre de les UP segueix la programació aportada, que situa la UP6 abans de la UP4 i la UP5.
+Les 73 hores del centre es complementen amb 27 hores de formació en empresa. L'ordre de les UP segueix la programació aportada: UP1, UP2, UP3, UP4, UP5 i UP6.
 
 ## 4. Materials i programes necessaris
 

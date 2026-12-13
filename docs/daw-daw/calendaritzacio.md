@@ -19,16 +19,16 @@ La proposta assumeix **2 hores per sessió**:
 
 ## Repartiment proposat per unitats
 
-La distribució reserva temps a totes les UP i manté l'ordre de la programació: UP1, UP2, UP3, UP6, UP4 i UP5.
+La distribució reserva temps a totes les UP i manté l'ordre de la programació: UP1, UP2, UP3, UP4, UP5 i UP6.
 
 | Unitat | Hores de referència al centre | Sessions | Hores presencials | Període |
 | --- | ---: | ---: | ---: | --- |
 | [UP1. Implantació d'arquitectures web](up1-implantacio-arquitectures.md) | 7 | 2 | 4 | 1r trimestre |
 | [UP2. Servidors web](up2/index.md) | 15 | 4 | 8 | 1r trimestre |
 | [UP3. Servidors d'aplicacions](up3-servidors-aplicacions.md) | 15 | 4 | 8 | 1r trimestre |
-| [UP6. Documentació i control de versions](up6-documentacio-versions/index.md) | 11 | 3 | 6 | 2n trimestre |
-| [UP4. Transferència d'arxius](up4-transferencia-arxius/index.md) | 14 | 3 | 6 | 2n trimestre |
-| [UP5. Serveis de xarxa](up5-serveis-xarxa.md) | 11 | 2 | 4 | 2n trimestre |
+| [UP4. Documentació i control de versions](up4-documentacio-versions/index.md) | 11 | 3 | 6 | 2n trimestre |
+| [UP5. Transferència d'arxius](up5-transferencia-arxius/index.md) | 14 | 3 | 6 | 2n trimestre |
+| [UP6. Serveis de xarxa](up6-serveis-xarxa.md) | 11 | 2 | 4 | 2n trimestre |
 | **Total** | **73** | **18** | **36** |  |
 
 ## Seqüència de sessions
@@ -45,14 +45,14 @@ La distribució reserva temps a totes les UP i manté l'ordre de la programació
 | 8 | **UP3** | Fitxers de configuració, biblioteques i cooperació amb el servidor web. |
 | 9 | **UP3** | Desplegament de l'aplicació i mecanismes de seguretat. |
 | 10 | **UP3** | Proves de funcionament, rendiment, incidències i documentació. |
-| 11 | **UP6** | Generadors de documentació, plantilles i documentació del projecte. |
-| 12 | **UP6** | Instal·lació, configuració i operacions bàsiques de Git. |
-| 13 | **UP6** | GitHub, seguretat del repositori i integració contínua. |
-| 14 | **UP4** | Instal·lació del servei FTP, usuaris, grups, permisos i quotes. |
-| 15 | **UP4** | Modes actiu i passiu i proves amb clients de terminal i gràfics. |
-| 16 | **UP4** | SFTP i transferència d'arxius integrada en el desplegament web. |
-| 17 | **UP5** | DNS, resolució de noms i registres per publicar una aplicació. |
-| 18 | **UP5** | Servei de directoris, OpenLDAP, autenticació centralitzada i tancament. |
+| 11 | **UP4** | Generadors de documentació, plantilles i documentació del projecte. |
+| 12 | **UP4** | Instal·lació, configuració i operacions bàsiques de Git. |
+| 13 | **UP4** | GitHub, seguretat del repositori i integració contínua. |
+| 14 | **UP5** | Instal·lació del servei FTP, usuaris, grups, permisos i quotes. |
+| 15 | **UP5** | Modes actiu i passiu i proves amb clients de terminal i gràfics. |
+| 16 | **UP5** | SFTP i transferència d'arxius integrada en el desplegament web. |
+| 17 | **UP6** | DNS, resolució de noms i registres per publicar una aplicació. |
+| 18 | **UP6** | Servei de directoris, OpenLDAP, autenticació centralitzada i tancament. |
 
 La seqüència pot adaptar-se al ritme del grup. El treball de cada UP pot continuar fora de la sessió presencial per completar les hores de treball semipresencial.
 
