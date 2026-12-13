@@ -34,7 +34,7 @@ hide:
   <a class="module-card" href="up2/"><strong>UP2 · Servidors web</strong><span>Mòduls, hosts virtuals, autenticació, HTTPS, certificats, logs, Docker i AWS.</span></a>
   <a class="module-card" href="up3/"><strong>UP3 · Servidors d'aplicacions</strong><span>Configuració, seguretat, cooperació amb el servidor web i rendiment.</span></a>
   <a class="module-card" href="up6-documentacio-versions/"><strong>UP6 · Documentació i versions</strong><span>Documentació, Git, GitHub i integració contínua.</span></a>
-  <a class="module-card" href="up4-transferencia-arxius/"><strong>UP4 · Transferència d'arxius</strong><span>FTP, SFTP, usuaris, permisos i modes de connexió.</span></a>
+  <a class="module-card" href="up4-transferencia-arxius/"><strong>UP4 · Administració de servidors de transferència</strong><span>FTP, SFTP, WebDAV, usuaris, proves i desplegament virtualitzat.</span></a>
   <a class="module-card" href="up5-serveis-xarxa/"><strong>UP5 · Serveis de xarxa</strong><span>DNS, directoris, OpenLDAP i autenticació centralitzada.</span></a>
 </div>
 

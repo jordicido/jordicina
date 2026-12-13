@@ -27,7 +27,7 @@ La distribució reserva temps a totes les UP i manté l'ordre de la programació
 | [UP2. Servidors web](up2/index.md) | 15 | 4 | 8 | 1r trimestre |
 | [UP3. Servidors d'aplicacions](up3-servidors-aplicacions.md) | 15 | 4 | 8 | 1r trimestre |
 | [UP6. Documentació i control de versions](up6-documentacio-versions/index.md) | 11 | 3 | 6 | 2n trimestre |
-| [UP4. Transferència d'arxius](up4-transferencia-arxius.md) | 14 | 3 | 6 | 2n trimestre |
+| [UP4. Transferència d'arxius](up4-transferencia-arxius/index.md) | 14 | 3 | 6 | 2n trimestre |
 | [UP5. Serveis de xarxa](up5-serveis-xarxa.md) | 11 | 2 | 4 | 2n trimestre |
 | **Total** | **73** | **18** | **36** |  |
 

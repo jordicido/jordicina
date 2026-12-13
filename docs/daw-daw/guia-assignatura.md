@@ -30,7 +30,7 @@ El mòdul s'organitza en sis unitats de programació. La **UP1** és la porta d'
 | [UP2](up2/index.md) | Configuració i seguretat del servidor web | 15 | 4 | 1r trimestre |
 | [UP3](up3-servidors-aplicacions.md) | Administració de servidors d'aplicacions | 15 | 4 | 1r trimestre |
 | [UP6](up6-documentacio-versions/index.md) | Documentació, control de versions i integració contínua | 11 | 3 | 2n trimestre |
-| [UP4](up4-transferencia-arxius.md) | Servidors de transferència d'arxius | 14 | 3 | 2n trimestre |
+| [UP4](up4-transferencia-arxius/index.md) | Servidors de transferència d'arxius | 14 | 3 | 2n trimestre |
 | [UP5](up5-serveis-xarxa.md) | Serveis de xarxa implicats en el desplegament | 11 | 2 | 2n trimestre |
 
 El calendari detallat de les [18 sessions](calendaritzacio.md) assumeix dues hores per sessió i distribueix el treball de cada UP.
