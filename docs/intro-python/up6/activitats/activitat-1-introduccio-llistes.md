@@ -2,7 +2,7 @@
 hide:
   - navigation
 ---
-# Activitat 5. Introducció a les llistes
+# Activitat 1. Introducció a les llistes
 
 **Mòdul:** Introducció a la programació en Python  
 **Unitat:** UP6. Estructures de dades avançades i tractament de documents  
@@ -254,4 +254,4 @@ Comprova que tots els programes funcionen, utilitza noms de variables descriptiu
 - Has provat els exemples i has revisat que els missatges siguen comprensibles.
 - El projecte està comprimit en ZIP i els fitxers tenen noms descriptius.
 
-[Índex de la UP6](../../up6-estructures-avancades.md) · [Activitat 4](activitat-4-inventory-manager.md) · [Teoria: llistes](../01-llistes.md)
+[Índex de la UP6](../../up6-estructures-avancades.md) · [Teoria: llistes](../01-llistes.md)
