@@ -37,7 +37,7 @@ Aprendrem a guardar dades en llistes i diccionaris, a recórrer-les i analitzar-
 1. [Llistes](up6/01-llistes.md): col·leccions ordenades, recorreguts i estadístiques.
 2. [Diccionaris](up6/02-diccionaris.md): dades amb camps i llistes de registres.
 3. [Tractament de documents](up6/03-documents.md): persistència, CSV, JSON i XML.
-4. [Activitats](up6/activitats/activitat-1-temperatures.md): quatre pràctiques, de la consolidació al repte integrador.
+4. [Activitats](up6/activitats/activitat-1-temperatures.md): cinc pràctiques de consolidació, tractament de dades i integració.
 5. [Recursos de dades](up6/recursos/index.md): el mateix inventari en CSV, JSON i XML.
 
 ## Activitats de la unitat
@@ -46,6 +46,7 @@ Aprendrem a guardar dades en llistes i diccionaris, a recórrer-les i analitzar-
 - [Activitat 2. Inventari d’una aula d’informàtica](up6/activitats/activitat-2-inventari-aula.md)
 - [Activitat 3. Importació i exportació d’un inventari](up6/activitats/activitat-3-formats.md)
 - [Activitat 4. SMX Inventory Manager](up6/activitats/activitat-4-inventory-manager.md)
+- [Activitat 5. Introducció a les llistes](up6/activitats/activitat-5-introduccio-llistes.md)
 
 ## Evidències
 
