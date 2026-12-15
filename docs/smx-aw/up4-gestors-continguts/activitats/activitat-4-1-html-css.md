@@ -308,14 +308,180 @@ Fes les últimes millores **pel teu compte**:
 
 El professor et demanarà modificar **un valor CSS en directe** i mostrar-ne l'efecte. Per exemple: canviar el color de la capçalera, el marge d'una targeta o la mida d'una imatge.
 
-## Ampliació voluntària
+## Part 5. Ampliació voluntària — Donem un aspecte professional al nostre web
 
-Si has acabat abans, tria una o dues millores:
+Una vegada completada la part obligatòria i superada la validació 2, pots continuar millorant el teu web incorporant noves tècniques d'HTML i CSS.
 
-- Afegir una quarta targeta amb una imatge diferent.
-- Incorporar una regla `@media` per canviar la disposició en pantalles estretes.
-- Aplicar `:hover` a les targetes o millorar els estats `:focus` dels camps del formulari.
-- Millorar l'estil del menú de navegació en pantalles petites.
+L'objectiu és aconseguir una pàgina més atractiva, moderna, accessible i adaptable a diferents dispositius. A diferència de les parts anteriors, hauràs d'investigar algunes propietats pel teu compte i experimentar amb diferents solucions.
+
+!!! info "Com treballar l'ampliació"
+    Tria lliurement els reptes que vulgues completar. No és necessari fer-los tots ni seguir un ordre determinat. Continua treballant sobre el mateix projecte, mantín els requisits obligatoris i escriu tots els estils en `css/estils.css`. No cal utilitzar JavaScript, biblioteques CSS ni gestors de continguts.
+
+| Repte | Dificultat | Conceptes principals |
+| --- | --- | --- |
+| 1. Secció de presentació | Inicial | Flexbox i composició |
+| 2. Targetes amb efectes | Inicial | Transicions i transformacions |
+| 3. Disseny adaptable | Intermèdia | Media queries |
+| 4. Formulari avançat | Intermèdia | HTML i pseudoclasses |
+| 5. Tema clar i fosc | Avançada | Variables CSS |
+| 6. Galeria fotogràfica | Avançada | CSS Grid |
+
+### Repte 1. Millora la secció de presentació
+
+Transforma la secció de presentació en una secció principal o *hero*, com les que apareixen en molts webs professionals.
+
+1. Distribuïx el text i la imatge en dues columnes utilitzant Flexbox.
+2. Aplica un fons diferent del de la resta del web. Pots provar un degradat de colors.
+3. Augmenta la grandària del títol principal i destaca el botó que permet accedir a la galeria.
+4. Centra verticalment els elements i deixa un espai adequat entre el text i la imatge.
+5. Comprova que els elements continuen sent llegibles en una finestra estreta.
+
+![Esquema d'una secció de presentació distribuïda amb Flexbox](../../../assets/up4/hero-flexbox.svg)
+
+**Propietats que pots investigar:** `align-items`, `justify-content`, `linear-gradient()`, `font-size` i `min-height`.
+
+**Comprovació:** el text i la imatge estan ben distribuïts, el botó funciona i el contingut és llegible.
+
+### Repte 2. Targetes amb efectes i animacions
+
+Millora l'aparença de les targetes de la galeria original.
+
+1. Afig una quarta targeta amb una imatge i un contingut diferents.
+2. Aplica ombres a totes les targetes.
+3. Fes que les imatges tinguen una altura uniforme sense deformar-se.
+4. Afig un efecte que eleve lleugerament la targeta quan es passa el ratolí per damunt.
+5. Fes que el canvi es produïsca de manera progressiva.
+6. Incorpora un botó o enllaç en cada targeta que porte a contingut relacionat. Comprova que tots els enllaços funcionen.
+
+**Propietats que pots investigar:** `box-shadow`, `transform`, `transition` i `object-fit`.
+
+Pista:
+
+```css
+.targeta:hover {
+    transform: translateY(-5px);
+}
+```
+
+Què hauries d'afegir a l'estil habitual de `.targeta` perquè el moviment no siga instantani, tant en entrar com en eixir amb el ratolí?
+
+**Comprovació:** totes les targetes mantenen un estil coherent, les imatges no es deformen i l'efecte es produïx de manera suau.
+
+### Repte 3. Disseny adaptable a ordinadors, tauletes i mòbils
+
+Adapta el teu web perquè es visualitze correctament en dispositius de diferents dimensions. Aprofita la galeria amb Flexbox que ja has creat.
+
+1. Fes que la galeria mostre fins a tres targetes per fila en ordinadors, dues en tauletes i una en mòbils.
+2. Adapta el menú de navegació perquè els enllaços siguen visibles i fàcils d'utilitzar també en mòbils.
+3. Ajusta la grandària dels títols i la distribució del text i la imatge de presentació.
+4. Comprova que les imatges no desborden els seus contenidors.
+5. Si la taula és massa ampla, permet el desplaçament horitzontal dins d'un contenidor de la taula, no de tota la pàgina.
+
+| Dispositiu | Amplària de prova orientativa | Targetes per fila |
+| --- | ---: | ---: |
+| Ordinador | 1280 px | 3 |
+| Tauleta | 768 px | 2 |
+| Mòbil | 375 px | 1 |
+
+![Comparació de la distribució de targetes en ordinador, tauleta i mòbil](../../../assets/up4/disseny-adaptable.svg)
+
+La il·lustració mostra la distribució amb sis targetes; no cal afegir-ne sis per completar aquest repte.
+
+**Conceptes que pots investigar:** `@media`, `flex-direction`, `flex-basis`, `max-width` i `overflow-x`.
+
+Pista:
+
+```css
+@media (max-width: 600px) {
+    .graella-targetes {
+        flex-direction: column;
+    }
+}
+```
+
+Adapta aquesta regla als teus estils; pot ser necessari ajustar també el valor de `flex` de les targetes. Comprova que el document HTML inclou una etiqueta `meta` de viewport adequada.
+
+**Comprovació:** utilitza les ferramentes de desenvolupament del navegador (F12) i el mode de dispositius per provar les tres amplàries indicades. La pàgina no ha de tindre desplaçament horitzontal general.
+
+### Repte 4. Millora el formulari de contacte
+
+Amplia el formulari original incorporant nous elements HTML i millorant-ne l'aparença i la validació.
+
+1. Incorpora un desplegable amb almenys tres opcions relacionades amb la temàtica del web.
+2. Afig un grup de botons de selecció (`radio`) que compartisquen el mateix atribut `name` i permeten triar una única opció.
+3. Afig una casella de confirmació (`checkbox`).
+4. Establix els camps obligatoris i una longitud mínima per al missatge.
+5. Associa una etiqueta `label` a cada camp i agrupa les opcions relacionades amb `fieldset` i `legend` quan siga adequat.
+6. Canvia l'aparença dels camps quan l'usuari els selecciona, mantenint un indicador de focus visible.
+7. Diferencia els camps vàlids i els no vàlids després d'interactuar-hi. No utilitzes únicament el color per comunicar un error.
+
+**Conceptes que pots investigar:** `select`, `option`, `required`, `minlength`, `:focus`, `:valid`, `:user-valid` i `:user-invalid`.
+
+!!! note "Formulari de prova"
+    No has de connectar el formulari a un servidor ni programar l'enviament de missatges. Utilitza únicament dades fictícies per a les comprovacions.
+
+**Comprovació:** intenta enviar el formulari buit, amb un correu incorrecte i amb un missatge massa curt. Comprova que la validació nativa del navegador impedix l'enviament i que pots navegar pels camps amb la tecla Tab.
+
+### Repte 5. Crea un tema clar i un tema fosc
+
+Investiga com es poden utilitzar les variables CSS (propietats personalitzades) per definir els colors principals d'un web.
+
+1. Defineix variables per al color principal, el fons, el text i el fons de les targetes.
+2. Substituïx els colors repetits del fitxer CSS per les variables corresponents.
+3. Crea un tema fosc que s'active automàticament segons les preferències del sistema operatiu o del navegador.
+4. Adapta també el menú, el formulari, les vores i els botons perquè el disseny siga coherent en els dos temes.
+5. Comprova que el contrast entre el text i el fons permet llegir còmodament tot el contingut.
+
+**Conceptes que pots investigar:** `:root`, `var()` i `prefers-color-scheme`.
+
+Pista:
+
+```css
+:root {
+    --color-principal: #2563eb;
+    --color-fons: #ffffff;
+    --color-text: #222222;
+}
+
+body {
+    background-color: var(--color-fons);
+    color: var(--color-text);
+}
+```
+
+Investiga com redefinir les variables dins d'una regla `@media (prefers-color-scheme: dark)`.
+
+**Comprovació:** mostra la mateixa pàgina amb el tema clar i el fosc. Pots canviar les preferències del sistema o emular-les amb les ferramentes de desenvolupament. Modifica una variable i comprova com afecta tots els elements que la utilitzen.
+
+### Repte 6. Crea una galeria fotogràfica amb CSS Grid
+
+Crea una nova secció amb una galeria d'imatges relacionada amb la temàtica del teu web. Mantín la galeria original de targetes amb Flexbox: en aquest repte aprendràs una altra manera de distribuir elements.
+
+1. Incorpora almenys sis imatges locals amb un atribut `alt` adequat.
+2. Distribuïx les imatges mitjançant CSS Grid.
+3. Fes que una de les imatges ocupe més espai que la resta.
+4. Aplica un espai uniforme entre imatges i evita que es deformen.
+5. Adapta la distribució de la galeria a pantalles estretes.
+6. Afig un enllaç a la nova secció des del menú de navegació.
+
+![Exemple de composició d'una galeria amb CSS Grid](../../../assets/up4/galeria-css-grid.svg)
+
+**Propietats que pots investigar:** `display: grid`, `grid-template-columns`, `grid-column`, `grid-row`, `gap` i `object-fit`.
+
+**Comprovació:** la imatge destacada ocupa més espai, la resta es distribuïx correctament i la galeria s'adapta a diferents amplàries sense desbordar la pàgina.
+
+### Validació 3 — Ampliació voluntària
+
+Si has completat algun repte, avisa el professor i mostra-li les millores en funcionament al navegador i el codi corresponent en Visual Studio Code.
+
+Hauràs de ser capaç de:
+
+- Mostrar quins reptes has completat i comprovar que funcionen.
+- Explicar les noves etiquetes HTML o propietats CSS que has utilitzat.
+- Modificar algun valor en directe i mostrar-ne l'efecte al navegador.
+- Demostrar que els requisits obligatoris de la pràctica continuen funcionant.
+
+Inclou les ampliacions en el mateix projecte ZIP de l'activitat original. No cal entregar documentació addicional. Aquesta validació només és necessària si has realitzat algun repte voluntari; les validacions 1 i 2 continuen sent obligatòries.
 
 ## Comprovació abans d'entregar
 
